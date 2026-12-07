@@ -1,0 +1,29 @@
+# Secrets and keys
+.env
+.env.*
+!.env.example
+*-keypair.json
+*.key
+.keys/
+
+# Rust and Anchor build output
+target/
+.anchor/
+test-ledger/
+
+# Program binaries dumped from devnet for tests (fetched by scripts/fetch-programs.sh)
+tests/fixtures/*.so
+
+# Node
+node_modules/
+web/.next/
+web/out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Vercel
+.vercel/
+
+# OS and editors
+.DS_Store
+*.log
