@@ -1,0 +1,25 @@
+[package]
+name = "pinned_terms"
+version = "0.1.0"
+description = "Pinned Terms: bonded pm-AMM markets whose holders can exit at a pinned price when the rules change"
+edition = "2021"
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "pinned_terms"
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build"]
+
+[dependencies]
+anchor-lang = { version = "=1.0.1", features = ["init-if-needed"] }
+anchor-spl = { version = "=1.0.1", features = ["token", "associated_token"] }
+pm_amm = { git = "https://github.com/sparkfun-labs/pm-amm", rev = "d5b407b6dbb83272e7dcd5b767270d5fd64786f1", features = ["cpi"] }
+fixed = "1"
+solana-sha256-hasher = "3.1.0"
