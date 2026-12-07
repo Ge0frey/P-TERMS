@@ -1,0 +1,4 @@
+# The tests use a current LiteSVM, whose runtime matches devnet's (SBPF v3).
+[toolchain]
+channel = "1.100.1"
+profile = "minimal"

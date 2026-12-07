@@ -1,0 +1,34 @@
+# LiteSVM tests for the pinned_terms program, run against the real pm-AMM and
+# Metaplex binaries dumped from devnet (scripts/fetch-programs.sh). A separate
+# workspace, so the host-only test dependencies never touch the on-chain build.
+[package]
+name = "pinned_terms_tests"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.97.1"
+publish = false
+
+[workspace]
+resolver = "3"
+
+[dependencies]
+
+[dev-dependencies]
+litesvm = "=0.18.3"
+pinned_terms = { path = "../../programs/pinned_terms", features = ["no-entrypoint"] }
+pm_amm = { git = "https://github.com/sparkfun-labs/pm-amm", rev = "d5b407b6dbb83272e7dcd5b767270d5fd64786f1", features = ["no-entrypoint"] }
+anchor-lang = "=1.0.1"
+anchor-spl = { version = "=1.0.1", features = ["token", "associated_token"] }
+fixed = "=1.28.0"
+solana-keypair = "3"
+solana-signer = "3"
+solana-transaction = "4"
+solana-message = "4"
+solana-account = "4"
+spl-token-interface = "*"
+spl-associated-token-account-interface = "*"
+proptest = "1"
+solana-compute-budget-interface = "3"
+solana-clock = "3"
+solana-transaction-error = "3"
+sha2 = "0.10"
