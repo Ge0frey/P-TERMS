@@ -104,12 +104,5 @@ On devnet: `npm run spike` (a full lifecycle), `npm run golden-path` (the judge'
 
 **If something fails:** "Reset wallet" starts over with a new wallet and market; the showcase shows the whole lifecycle, and the [product demo](https://youtu.be/N4ua9yCWVYI) records the judge's path. Pages other than the start page fund a wallet only on "Fund my wallet".
 
-## Known limitations
-- Devnet and play money only; traction so far is the team's testing.
-- The creator still chooses the outcome: the program checks that a resolution cites an existing clause of the final text and records it, not that the outcome is right. The bond keeps the shares holders exit and returns them to the creator, so the resolver can hold a stake. No resolution deadline: if the creator never resolves, positions can't be claimed.
-- The pin averages recorded prices (the opening, trades through the program, `sample_price`), each held until the next record. Nothing samples on a schedule yet: in a quiet market, a price recorded during a brief move and reverted by a direct pool swap weighs on the pin until someone samples again. Judge markets change minutes after opening, so their pin averages that span.
-- The bond must cover every pinned share on the larger side, so it caps a market's pinned positions. Shares bought directly on the pool aren't pinned.
-- No creator console or markets list yet; the team commands create markets.
-- Judge markets end on 15 Dec 2026; the team resolves them from Coinbase candles (`npm run resolve-judge-markets`).
-- The program doesn't limit who trades a judge or showcase market; the app does.
-- The browser polls the public devnet RPC, which rate-limits bursts; the app retries.
+## License
+MIT
