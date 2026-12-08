@@ -1,0 +1,49 @@
+{
+  "name": "pinned-terms-web",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "NODE_OPTIONS=--network-family-autoselection-attempt-timeout=2000 next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "capacity": "node --env-file-if-exists=../.env --network-family-autoselection-attempt-timeout=2000 --no-warnings --import ./scripts/node-hooks.ts scripts/capacity.ts",
+    "test": "node --no-warnings --import ./scripts/node-hooks.ts --test tests/*.test.ts",
+    "spike": "node --env-file-if-exists=../.env --network-family-autoselection-attempt-timeout=2000 --no-warnings --import ./scripts/node-hooks.ts scripts/spike.ts",
+    "fund-wallets": "node --env-file-if-exists=../.env --network-family-autoselection-attempt-timeout=2000 --no-warnings --import ./scripts/node-hooks.ts scripts/fund-wallets.ts",
+    "create-market": "node --env-file-if-exists=../.env --network-family-autoselection-attempt-timeout=2000 --no-warnings --import ./scripts/node-hooks.ts scripts/team.ts create-market",
+    "amend": "node --env-file-if-exists=../.env --network-family-autoselection-attempt-timeout=2000 --no-warnings --import ./scripts/node-hooks.ts scripts/team.ts amend",
+    "trade": "node --env-file-if-exists=../.env --network-family-autoselection-attempt-timeout=2000 --no-warnings --import ./scripts/node-hooks.ts scripts/team.ts trade",
+    "resolve": "node --env-file-if-exists=../.env --network-family-autoselection-attempt-timeout=2000 --no-warnings --import ./scripts/node-hooks.ts scripts/team.ts resolve",
+    "withdraw-bond": "node --env-file-if-exists=../.env --network-family-autoselection-attempt-timeout=2000 --no-warnings --import ./scripts/node-hooks.ts scripts/team.ts withdraw-bond",
+    "exit": "node --env-file-if-exists=../.env --network-family-autoselection-attempt-timeout=2000 --no-warnings --import ./scripts/node-hooks.ts scripts/team.ts exit",
+    "claim": "node --env-file-if-exists=../.env --network-family-autoselection-attempt-timeout=2000 --no-warnings --import ./scripts/node-hooks.ts scripts/team.ts claim",
+    "coinbase": "node --env-file-if-exists=../.env --network-family-autoselection-attempt-timeout=2000 --no-warnings --import ./scripts/node-hooks.ts scripts/team.ts coinbase",
+    "golden-path": "node --env-file-if-exists=../.env --network-family-autoselection-attempt-timeout=2000 --no-warnings --import ./scripts/node-hooks.ts scripts/team.ts golden-path",
+    "resolve-judge-markets": "node --env-file-if-exists=../.env --network-family-autoselection-attempt-timeout=2000 --no-warnings --import ./scripts/node-hooks.ts scripts/team.ts resolve-judge-markets",
+    "stats": "node --env-file-if-exists=../.env --network-family-autoselection-attempt-timeout=2000 --no-warnings --import ./scripts/node-hooks.ts scripts/team.ts stats",
+    "move": "node --env-file-if-exists=../.env --network-family-autoselection-attempt-timeout=2000 --no-warnings --import ./scripts/node-hooks.ts scripts/team.ts move"
+  },
+  "dependencies": {
+    "@anchor-lang/core": "1.0.3",
+    "@pm-amm/sdk": "0.2.0",
+    "@solana/spl-token": "0.4.15",
+    "@solana/web3.js": "1.98.4",
+    "bn.js": "5.2.5",
+    "bs58": "6.0.0",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}
