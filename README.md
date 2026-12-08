@@ -4,7 +4,7 @@ A Solana prediction-market venue where, if the creator changes a market's rules 
 
 Prediction markets get "clarified" after people have bet, and holders are stuck with the new reading: a Polymarket trader reports losing $500K when a market's rules changed late ([DeFi Rate](https://defirate.com/news/polymarket-trader-loses-500k-loss-after-rules-change-microstrategy-btc-market/)), Kalshi faces a class action over a carve-out ([Decrypt](https://decrypt.co/360293/kalshi-sued-refusing-pay-out-prediction-market-iran-leader-death)), and Polymarket's clarifications apply to open positions ([Polymarket](https://help.polymarket.com/en/articles/13364548-how-are-markets-clarified)). In Pinned Terms the remedy is written in a Solana program before anyone buys: each position records the rules version it was bought under, a rule change opens an exit window, and the old version's holders sell to the creator's bond at the pool's average price from before the announcement.
 
-**Built for** Perps and Prediction Markets (Solana Foundation): main track and the pm-AMM bounty · **Try it:** https://pinned-terms.vercel.app (devnet, play money, no wallet extension) · **Video:** (pending)
+**Built for** Perps and Prediction Markets (Solana Foundation): main track and the pm-AMM bounty · **Try it:** https://pinned-terms.vercel.app (devnet, play money, no wallet extension) · **Videos:** [product demo](https://youtu.be/N4ua9yCWVYI) · [technical walkthrough](https://youtu.be/2pyr70jtYoQ)
 
 **Try it in 60 seconds:** open the link, wait for "Ready" → "Open my market" → "Buy YES" → "Play the creator" → "Exit at …" → "See a resolved market".
 
@@ -102,7 +102,7 @@ On devnet: `npm run spike` (a full lifecycle), `npm run golden-path` (the judge'
 ## Demo
 **Team commands:** `npm run <name>` in `web/`: those listed at the top of `web/scripts/team.ts`, plus `capacity`, `fund-wallets` and `spike`.
 
-**If something fails:** "Reset wallet" starts over with a new wallet and market; the showcase shows the whole lifecycle. Pages other than the start page fund a wallet only on "Fund my wallet".
+**If something fails:** "Reset wallet" starts over with a new wallet and market; the showcase shows the whole lifecycle, and the [product demo](https://youtu.be/N4ua9yCWVYI) records the judge's path. Pages other than the start page fund a wallet only on "Fund my wallet".
 
 ## Known limitations
 - Devnet and play money only; traction so far is the team's testing.
