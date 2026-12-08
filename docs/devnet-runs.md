@@ -39,15 +39,15 @@ Every link below opens a landed transaction on Solana devnet. Program: [`DEjwdgt
 | Exit at the pin, paid from the bond | [2WLPRkZs…](https://explorer.solana.com/tx/2WLPRkZs275YSpjwFTjGyUQZToqrJuyWifRdtGfUKZ621KBEtk4ZaXR3MYJk33BseBYriF5fqoDnKEEveGp1s5cN?cluster=devnet) |
 
 ## Activity so far
-From `npm run stats`, 6 Dec 2026 23:34 UTC, 142 landed transactions. So far the "other wallets" are the team's own test runs: each run, in a browser or with `golden-path`, uses a new wallet.
+From `npm run stats`, 8 Dec 2026 18:11 UTC, 161 landed transactions. "Team wallets" are the creator, market maker and funder. "Other wallets" are browser wallets: judges, testers and the team's own test runs, each of which uses a new wallet, in a browser or with `golden-path`.
 
 | Activity | Other wallets | Team wallets |
 |---|---|---|
-| Markets created | | 20 (judge 14, showcase 2, other 4) |
-| Buys | 17 (150.00 mUSDC in) | 4 (40.00 mUSDC in) |
+| Markets created | | 22 (judge 16, showcase 2, other 4) |
+| Buys | 21 (180.00 mUSDC in) | 4 (40.00 mUSDC in) |
 | Sales at market | 2 (9.60 mUSDC out) | 0 |
-| Exits at the pin | 12 (118.44 mUSDC paid by bonds) | 1 (18.89 mUSDC paid by bonds) |
+| Exits at the pin | 14 (138.21 mUSDC paid by bonds) | 1 (18.89 mUSDC paid by bonds) |
 | Claims | 1 (7.66 mUSDC paid) | 4 (18.18 mUSDC paid) |
-| Rule changes | | 17 |
+| Rule changes | | 20 |
 | Resolutions | | 5 |
-| Distinct wallets that traded, exited or claimed | 17 | |
+| Distinct wallets that traded, exited or claimed | 21 | |
